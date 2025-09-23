@@ -14,7 +14,7 @@ import Link from 'next/link';
 import Blockbuster from '../components/blockbuster';
 import Faqs from '../components/faqs';
 
-export default function AmadaMiaPage() {
+export default function Index() {
   const [lastClick, setLastClick] = useState('');
   const [slide, setSlide] = useState(0);
   const trackRef = useRef(null);
