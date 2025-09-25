@@ -306,6 +306,12 @@ export default function Index() {
               </div>,
             )}
           </div>
+          <div className="flex flex-col justify-start md:justify-center items-start md:items-center mt-20">
+            <Link href="#contact">
+              <a onClick={() => setLastClick('benefits')} className="button mb-4">{hero.cta.main ?? 'Contáctanos'}</a>
+            </Link>
+            <p className="-ft-1">{hero.cta.second}</p>
+          </div>
         </div>
       </section>
 
@@ -333,11 +339,16 @@ export default function Index() {
                 <div className="flex flex-col border border-neutral-800 rounded-3xl pt-20 p-8 flex-grow gap-4">
                   <p>{i.description}</p>
                   <ul className="flex-grow">{i.specs.map(s => <li>— {s}</li>)}</ul>
-                  <p
-                    className="ft-2 font-semibold mt-20 p-4 rounded-2xl bg-yellow-400 text-center shadow-md">{i.price}</p>
+                  {/*<p className="ft-2 font-semibold mt-20 p-4 rounded-2xl bg-yellow-400 text-center shadow-md">{i.price}</p>*/}
                 </div>
               </div>,
             )}
+          </div>
+          <div className="flex flex-col justify-start md:justify-center items-start md:items-center mt-20">
+            <Link href="#contact">
+              <a onClick={() => setLastClick('catalogo')} className="button mb-4">{hero.cta.main ?? 'Contáctanos'}</a>
+            </Link>
+            <p className="-ft-1">{hero.cta.second}</p>
           </div>
         </div>
       </section>
@@ -358,8 +369,14 @@ export default function Index() {
                 <p className="ft-0 text-right">
                   {i.title}
                 </p>
-              </div>
+              </div>,
             )}
+          </div>
+          <div className="flex flex-col justify-start md:justify-center items-start md:items-center mt-20">
+            <Link href="#contact">
+              <a onClick={() => setLastClick('testimonios')} className="button mb-4">{hero.cta.main ?? 'Contáctanos'}</a>
+            </Link>
+            <p className="-ft-1">{hero.cta.second}</p>
           </div>
         </div>
       </section>
@@ -385,8 +402,14 @@ export default function Index() {
                   <h3>{i.title}</h3>
                   <p>{i.description}</p>
                 </div>
-              </div>
+              </div>,
             )}
+          </div>
+          <div className="flex flex-col justify-start md:justify-center items-start md:items-center mt-20">
+            <Link href="#contact">
+              <a onClick={() => setLastClick('garantias')} className="button mb-4">{hero.cta.main ?? 'Contáctanos'}</a>
+            </Link>
+            <p className="-ft-1">{hero.cta.second}</p>
           </div>
         </div>
       </section>
@@ -405,8 +428,14 @@ export default function Index() {
                 <div className="relative w-3/4 md:w-full flex flex-col flex-grow p-12 border-2 rounded-3xl shadow-md">
                   <h3 className="ft-2">{i.title}</h3>
                 </div>
-              </div>
+              </div>,
             )}
+          </div>
+          <div className="flex flex-col justify-start md:justify-center items-start md:items-center mt-20">
+            <Link href="#contact">
+              <a onClick={() => setLastClick('cobertura')} className="button mb-4">{hero.cta.main ?? 'Contáctanos'}</a>
+            </Link>
+            <p className="-ft-1">{hero.cta.second}</p>
           </div>
         </div>
       </section>
